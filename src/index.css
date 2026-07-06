@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cloud text-maroon antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-mauve text-white font-semibold px-8 py-3 rounded-lg shadow-lg
+           hover:bg-opacity-90 transform hover:-translate-y-0.5
+           transition-all duration-300 ease-out inline-flex items-center gap-2;
+  }
+
+  .card-dark {
+    @apply bg-navy text-cloud rounded-xl p-6 shadow-xl;
+  }
+
+  .section-title {
+    @apply text-3xl md:text-4xl font-bold text-maroon mb-8;
+  }
+}
